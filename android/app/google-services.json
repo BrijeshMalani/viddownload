@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "324101193641",
+    "project_id": "viddownloadandroid",
+    "storage_bucket": "viddownloadandroid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324101193641:android:05fdf2be67da4f5c2fceb8",
+        "android_client_info": {
+          "package_name": "com.vid.saver.mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBN2bHAP5lXiKSAPQZgGmTY3v28iAZ4RU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
